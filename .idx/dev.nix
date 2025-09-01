@@ -28,6 +28,8 @@
         web = {
           command = ["npm" "run" "dev" "--" "--port" "$PORT"];
           manager = "web";
+          # Enable networking for this preview
+          networking = true;
         };
       };
     };
